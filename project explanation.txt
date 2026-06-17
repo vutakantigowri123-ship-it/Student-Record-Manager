@@ -1,0 +1,127 @@
+# Student Record Manager
+
+## Project Overview
+
+Student Record Manager is a beginner-friendly Python application designed to manage student information efficiently. The application allows users to add, view, search, and analyze student records through a simple command-line interface.
+
+The project demonstrates fundamental programming concepts and provides hands-on experience with Linux, Docker, Git, and GitHub. It is intended as a learning project for beginners who want to understand the complete software development workflow, from writing code to containerization and version control.
+
+---
+
+## Objectives
+
+The main objectives of this project are:
+
+* To understand Python programming fundamentals.
+* To practice file handling operations.
+* To learn how data can be stored and retrieved from text files.
+* To gain experience with Docker containerization.
+* To understand Git version control and GitHub repository management.
+* To develop problem-solving and application development skills.
+
+---
+
+## Features
+
+### Add Student
+
+Users can enter student details such as roll number, name, and marks. The information is stored permanently in a text file.
+
+### View Students
+
+The application retrieves and displays all stored student records in a readable format.
+
+### Search Student
+
+Users can search for a specific student using the roll number and view the corresponding details.
+
+### Calculate Average Marks
+
+The application calculates the average marks of all students available in the record file.
+
+### Exit Application
+
+Provides a safe way to terminate the program.
+
+---
+
+## Technologies Used
+
+### Python
+
+Used to develop the application logic and implement all functionalities.
+
+### Linux
+
+Used as the development environment for creating files, organizing directories, and executing the application.
+
+### Docker
+
+Used to package the application and its dependencies into a container, ensuring consistent execution across different environments.
+
+### Git
+
+Used to track changes made to the project and maintain version history.
+
+### GitHub
+
+Used as a remote repository for storing, sharing, and showcasing the project.
+
+---
+
+## Project Structure
+
+The project consists of the following files:
+
+* **app.py** – Contains the main application logic.
+* **students.txt** – Stores student records.
+* **Dockerfile** – Defines the Docker image configuration.
+* **README.md** – Contains project documentation.
+* **.gitignore** – Excludes unnecessary files from version control.
+
+---
+
+## Working Principle
+
+The application follows a menu-driven approach. Users select an operation from the menu, and the corresponding functionality is executed.
+
+When a student is added, the details are stored in a text file. Whenever the user chooses to view or search records, the application reads data from the file and displays the required information. Average marks are calculated by processing all stored records.
+
+This approach helps beginners understand how applications interact with files and manage persistent data.
+
+---
+
+## Testing
+
+The application is tested by verifying the following operations:
+
+* Adding student records.
+* Viewing all stored records.
+* Searching for existing and non-existing students.
+* Calculating average marks.
+* Handling invalid inputs.
+* Ensuring proper program termination.
+
+---
+
+## Learning Outcomes
+
+After completing this project, the developer gains practical knowledge of:
+
+* Python basics
+* Functions
+* Loops and conditions
+* String manipulation
+* File handling
+* Exception handling
+* Linux fundamentals
+* Docker fundamentals
+* Git workflows
+* GitHub repository management
+* Project documentation practices
+
+---
+
+## Conclusion
+
+Student Record Manager is a simple yet effective project that combines programming fundamentals with modern software development tools. It serves as an excellent starting point for beginners and provides a strong foundation for developing more advanced applications in the future.
