@@ -1,0 +1,6 @@
+101,Ravi,85
+102,Priya,90
+103,Kiran,78
+104,Anjali,92
+105,Rohit,88
+10,Gowri,100
